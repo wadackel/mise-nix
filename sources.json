@@ -1,22 +1,22 @@
 {
-  "version": "2026.12.13",
-  "tag": "v2026.12.13",
+  "version": "2026.12.14",
+  "tag": "v2026.12.14",
   "platforms": {
     "aarch64-darwin": {
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.13/mise-v2026.12.13-macos-arm64.tar.gz",
-      "hash": "sha256-KPBHbHtPSIBSfui+2mUlCovtOLPodv2tAfvCVToi61s="
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-macos-arm64.tar.gz",
+      "hash": "sha256-V+5IuDRBtIzsq4S4gDfxFGIb76l+wLZ+ugXRCmMVVUg="
     },
     "x86_64-darwin": {
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.13/mise-v2026.12.13-macos-x64.tar.gz",
-      "hash": "sha256-7O8Ij/S10HmI7KdZtOxlpCkeXVQH3i0u4vlkKDtbxnY="
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-macos-x64.tar.gz",
+      "hash": "sha256-FFViZfhHU42aClo8QPwvcOeAKpTOLmn6O+57+vEdKv0="
     },
     "aarch64-linux": {
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.13/mise-v2026.12.13-linux-arm64-musl.tar.gz",
-      "hash": "sha256-Mo8+DvjrYqgs1i7EWUl/zdKh8NAtmlJHe7L03FG61kU="
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-arm64-musl.tar.gz",
+      "hash": "sha256-JRwyCkk3tNRMcIZ98Lk2ZNT45QlFqrKcAOKPjfP5Vms="
     },
     "x86_64-linux": {
-      "url": "https://github.com/jdx/mise/releases/download/v2026.12.13/mise-v2026.12.13-linux-x64-musl.tar.gz",
-      "hash": "sha256-22wu0XUhZBEjlSZO2/F2fO6BtM0cI2RY5m3KhAxh2fc="
+      "url": "https://github.com/jdx/mise/releases/download/v2026.12.14/mise-v2026.12.14-linux-x64-musl.tar.gz",
+      "hash": "sha256-qjzxOtcLF9ZqIkvmTwDIxlUWPWxze9/6uX5SRo+uL2w="
     }
   }
 }
